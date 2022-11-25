@@ -1,3 +1,3 @@
 # Welcome to the [`steamyfish-theme` wiki]()!
 
-![Repository Picture](https://github.com/VitalikLevin/steamyfish-theme/blob/master/assets/repo-pic.png?raw=true)
+![Extension's Logo](https://github.com/vitaliklevin/steamyfish-theme/blob/master/assets/logo.svg)
