@@ -1,3 +1,11 @@
 # Welcome to the [`steamyfish-theme` wiki]()!
 
-![Extension's Logo](https://github.com/vitaliklevin/steamyfish-theme/blob/master/assets/logo.svg)
+### `prefers-color-scheme` test
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/VitalikLevin/steamyfish-theme/master/assets/icon-white.png">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/VitalikLevin/steamyfish-theme/master/assets/icon-black.png">
+  <img alt="Bones of fish" width="128"
+    src="https://raw.githubusercontent.com/VitalikLevin/steamyfish-theme/master/assets/icon-black-border.png">
+</picture>
